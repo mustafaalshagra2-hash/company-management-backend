@@ -1,0 +1,15 @@
+# Java/Maven build output
+/target/
+*.jar
+
+# Database files (Do NOT upload your local DB)
+*.db
+*.sqlite
+
+# IDE configuration files
+.vscode/
+.idea/
+*.iml
+
+# Log files
+*.log
